@@ -22,7 +22,33 @@ I'm using a stratified split.
 
 Dataset by Realinho, V., Vieira Martins, M., Machado, J. and Baptista, L. (2021).
 
+## What's in here
+
+- `data/data.csv` - the dataset
+- `notebooks/student_dropout_analysis.ipynb` - the whole project: data checks, train/test split,
+  EDA, pre-processing, logistic regression and random forest, grid search, cross-validation,
+  and the final test-set comparison
+- `figures/` - the charts and the test results table used in the report (the notebook
+  recreates these when it runs)
+
 ## Running the code
 
-Still working on this. The notebooks will go in a `notebooks/` folder, and I'll add a
-`requirements.txt` with the packages and the steps to run everything.
+1. Install Python 3.11 or newer.
+2. Install the packages:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Start Jupyter from the repo folder and open the notebook:
+   ```
+   jupyter notebook notebooks/student_dropout_analysis.ipynb
+   ```
+4. Run all cells (Kernel > Restart & Run All). It takes about 2 minutes, mostly the
+   random forest grid search. The random seed is fixed (42), so you should get the same
+   numbers as the report.
+
+## Results (test set, 885 students)
+
+| Model | Accuracy | Macro F1 | Dropout recall |
+|---|---|---|---|
+| Logistic regression | 0.73 | 0.69 | 0.68 |
+| Random forest | 0.76 | 0.71 | 0.71 |

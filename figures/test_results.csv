@@ -1,0 +1,3 @@
+model,accuracy,macro F1,Dropout recall,Enrolled recall,Graduate recall
+Logistic regression,0.732,0.695,0.683,0.648,0.794
+Random forest,0.758,0.713,0.711,0.591,0.848
