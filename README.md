@@ -52,3 +52,9 @@ Dataset by Realinho, V., Vieira Martins, M., Machado, J. and Baptista, L. (2021)
 |---|---|---|---|
 | Logistic regression | 0.73 | 0.69 | 0.68 |
 | Random forest | 0.76 | 0.71 | 0.71 |
+
+## Use of generative AI
+
+The code in the notebook and the first draft of this README were written by Claude (Anthropic),
+a generative AI assistant, to carry out my design decisions. Full details are in the
+Declaration of Generative AI Use (Section 1.3) of the report.
